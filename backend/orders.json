@@ -1,0 +1,25 @@
+[
+  {
+    "id": "1768413480164",
+    "customerName": "Obila Oketch Dawen",
+    "phoneNumber": "0797537766",
+    "location": "RUIRU",
+    "email": "obiladawen@gmail.com",
+    "notes": "",
+    "items": [
+      {
+        "id": "box-profile-30-Tile Red-3",
+        "productId": "box-profile-30",
+        "name": "Box Profile Mabati",
+        "price": 520,
+        "image": "https://via.placeholder.com/600x400/ea580c/ffffff?text=Box+Profile+Mabati",
+        "color": "Tile Red",
+        "length": "3",
+        "quantity": 20
+      }
+    ],
+    "total": 10400,
+    "status": "pending",
+    "timestamp": "2026-01-14T17:58:00.164Z"
+  }
+]
